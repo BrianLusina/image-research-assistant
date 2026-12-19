@@ -438,7 +438,7 @@ wheels = [
 
 [[package]]
 name = "gradio"
-version = "6.33.0"
+version = "6.33.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -452,8 +452,8 @@ dependencies = [
     { name = "huggingface-hub" },
     { name = "jinja2" },
     { name = "markupsafe" },
+    { name = "meteorjson" },
     { name = "numpy" },
-    { name = "orjson" },
     { name = "packaging" },
     { name = "pandas" },
     { name = "pillow" },
@@ -470,9 +470,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "uvicorn" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/52/4d/a5b42ef8156b7d0dae2fb4d9041623c4579858f18ccf5f9ee64c06c91b0d/gradio-6.33.0.tar.gz", hash = "sha256:1ac90d724574f314b6dbab90eb18dcd49eea3257e45c04b25b8e321d3c3887e8", size = 45155908, upload-time = "2026-12-01T20:52:37.325Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2c/e4/617d74f20bf7ee60b991ec01e23d558e289cc407b2c0fab40fc7d6a89828/gradio-6.33.1.tar.gz", hash = "sha256:d8daacdd327c4e9b52f565cdb282356b1c0702cdd3f1d37e6a317e89f5e09cf2", size = 45162015, upload-time = "2026-12-15T14:46:35.936Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0b/ba/99e2225459f6bdb6006ba0b046cf3f60ad22355496969d33df184eb3696c/gradio-6.33.0-py3-none-any.whl", hash = "sha256:134f4a25013b61561073601007dfebcf8c2a9c9ada1c5051d496c81cae591208", size = 31398971, upload-time = "2026-12-01T20:52:33.563Z" },
+    { url = "https://files.pythonhosted.org/packages/72/56/20284c1e7e6ac6d3841779406c0049b1275f097e425e4cc4e15fd09be67a/gradio-6.33.1-py3-none-any.whl", hash = "sha256:550a7b7098b84089bb1d40a809543a963c8f64ed5e243eb31e830c1b17d99422", size = 31400792, upload-time = "2026-12-15T14:46:29.298Z" },
 ]
 
 [[package]]
